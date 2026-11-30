@@ -3,5 +3,10 @@
     "date": "2026-11-30",
     "file": "notion-templates/lifebalance-os.md",
     "model": "openrouter/free"
+  },
+  {
+    "date": "2026-11-30",
+    "file": "notion-templates/sarh-content-hub.md",
+    "model": "openrouter/free"
   }
 ]

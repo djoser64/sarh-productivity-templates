@@ -1,35 +1,35 @@
-# SARH Content Hub — Multi-Platform Content Calendar & Publishing Notion Template
+# SARH Content Hub — Multi-Platform Content Calendar & Publishing Notion Template for Creators
 
-**Multi-platform content ideation, scripting, and publishing calendar for creators.**
+**A multi-platform Notion content calendar for content ideation, scripting, scheduling, and publishing — built for creators who want consistency.**
 
 ---
 
-## The Problem This Template Solves
+## The Content Creator Problem This Notion Template Solves
 
-Content creators juggle ideas, scripts, publishing calendars, and performance across platforms — usually in disconnected tools. Without a central hub, consistency suffers and publishing becomes chaotic.
+Content creators juggle ideas, scripts, publishing calendars, and performance across platforms — often in disconnected tools. Without a central content hub, consistency suffers and publishing becomes chaotic.
 
-**SARH Content Hub** centralizes your entire content workflow — from ideation to scripting to publishing — in one Notion workspace.
+**SARH Content Hub** centralizes your entire content workflow in Notion — from content ideation and scripting to multi-platform scheduling and publishing — in one organized workspace.
 
 ---
 
 ## Key Features
 
-- **Content Ideation Bank** — capture and score content ideas.
-- **Multi-Platform Calendar** — plan and schedule across all your platforms.
-- **Scripting & Production** — manage scripts and production workflows.
-- **Publishing Tracker** — track what is live and what is coming up.
+- **Content Ideation Bank** — capture, organize, and score content ideas so you always know what to create next.
+- **Multi-Platform Content Calendar** — plan and schedule content across all your platforms in one Notion calendar.
+- **Scripting & Production Workflow** — manage scripts, production tasks, and content workflows from draft to ready.
+- **Publishing Tracker** — track what is live, what is scheduled, and what is coming up next.
 
 ---
 
-## Download / Get the Template
+## Download the SARH Content Hub Notion Template
 
-**[Get the SARH Content Hub Template](https://payhip.com/sarhtech)**
+**[Get the SARH Content Hub Template on Payhip](https://payhip.com/sarhtech)**
 
 Instant lifetime access via **SARH Technologies on Payhip**.
 
 ---
 
-## Upgrade to the Pro Edition
+## Upgrade to the SARH Content Hub Pro Edition
 
 **[Get the Pro Edition on Payhip](https://payhip.com/sarhtech)**
 
