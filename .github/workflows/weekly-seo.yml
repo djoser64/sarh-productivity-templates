@@ -1,4 +1,4 @@
-﻿name: Weekly Free SEO Agent
+name: Weekly Free SEO Agent
 on:
   schedule:
     - cron: '0 8 * * 1'
@@ -16,6 +16,7 @@ jobs:
       - name: Run SEO Agent
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SEO_MODEL: openrouter/free
         run: python scripts/seo_agent.py
       - name: Commit and push
         run: |
