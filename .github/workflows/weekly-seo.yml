@@ -13,11 +13,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          
+      - name: Install dependencies
+        run: pip install requests
+        
       - name: Run SEO Agent
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           SEO_MODEL: openrouter/free
         run: python scripts/seo_agent.py
+        
       - name: Commit and push
         run: |
           git config --local user.email "seo-agent@sarhtech.local"
