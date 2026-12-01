@@ -5,6 +5,9 @@ Welcome to the official open-core template repository by **SARH Technologies**. 
 
 ---
 
+<!-- GUMROAD:START -->
+<!-- GUMROAD:END -->
+
 ## 📊 1. Excel Spreadsheets (Free Downloads + Pro Editions)
 
 Download the **Free Edition** directly from this repository to test the layout, or unlock full automated dashboards, dynamic charts, and unlimited tracking with the **Pro Edition**.
@@ -43,6 +46,9 @@ Complete, ready-to-duplicate Notion workspaces designed for founders, freelancer
 | [Second Brain OS](./notion-templates/second-brain-os.md) | PARA-method knowledge management, notes, and resource vault | [**Get Template**](https://payhip.com/sarhtech) | **$9.98** |
 | [SoloFlow OS](./notion-templates/soloflow-os.md) | Streamlined task, sprint, and daily focus manager for solopreneurs | [**Get Template**](https://payhip.com/sarhtech) | **$7.99** |
 | [SARH Content Hub](./notion-templates/sarh-content-hub.md) | Multi-platform content ideation, scripting, and publishing calendar | [**Get Template**](https://payhip.com/sarhtech) | **$6.99** |
+
+---
+## 🖥️ 4. Desktop Applications (Windows Software Suite)
 
 ---
 
