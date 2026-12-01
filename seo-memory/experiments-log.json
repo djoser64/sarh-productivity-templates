@@ -13,5 +13,10 @@
     "date": "2026-11-30",
     "file": "excel-templates/habit-monthly-budget-tracker.md",
     "model": "openrouter/free"
+  },
+  {
+    "date": "2026-12-01",
+    "file": "excel-templates/debt-payoff-tracker.md",
+    "model": "openrouter/free"
   }
 ]
