@@ -18,5 +18,10 @@
     "date": "2026-12-01",
     "file": "excel-templates/debt-payoff-tracker.md",
     "model": "openrouter/free"
+  },
+  {
+    "date": "2026-12-01",
+    "file": "notion-templates/soloflow-os.md",
+    "model": "openrouter/free"
   }
 ]
