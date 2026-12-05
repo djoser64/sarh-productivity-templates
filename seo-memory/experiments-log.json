@@ -23,5 +23,10 @@
     "date": "2026-12-01",
     "file": "notion-templates/soloflow-os.md",
     "model": "openrouter/free"
+  },
+  {
+    "date": "2026-12-05",
+    "file": "excel-templates/subscription-bill-tracker.md",
+    "model": "openrouter/free"
   }
 ]
