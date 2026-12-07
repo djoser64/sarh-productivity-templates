@@ -28,5 +28,10 @@
     "date": "2026-12-05",
     "file": "excel-templates/subscription-bill-tracker.md",
     "model": "openrouter/free"
+  },
+  {
+    "date": "2026-12-07",
+    "file": "notion-templates/smartlead-ai-crm-os.md",
+    "model": "openrouter/free"
   }
 ]
