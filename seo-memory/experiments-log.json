@@ -33,5 +33,10 @@
     "date": "2026-12-07",
     "file": "notion-templates/smartlead-ai-crm-os.md",
     "model": "openrouter/free"
+  },
+  {
+    "date": "2026-12-15",
+    "file": "excel-templates/personal-budget-finance-dashboard.md",
+    "model": "openrouter/free"
   }
 ]
